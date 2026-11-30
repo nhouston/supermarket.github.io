@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "11/24/2026, 7:31:09 PM",
+  "lastUpdated": "11/30/2026, 8:53:25 PM",
   "prices": {
     "Tesco": {},
     "Asda": {},
@@ -22,15 +22,15 @@
         "name": "Fyffes Bananas 5 Pack"
       },
       "Rice": {
-        "price": 1.4,
-        "name": "Bens Original Golden Vegetable Microwave Rice"
+        "price": 0.85,
+        "name": "Morrisons Golden Vegetable Rice"
       },
       "Pasta": {
         "price": 0.69,
         "name": "Morrisons Penne"
       },
       "Chicken Breast": {
-        "price": 2.51,
+        "price": 2.75,
         "name": "Morrisons British Chicken Breast Fillets 330g"
       },
       "Potatoes": {
@@ -38,8 +38,8 @@
         "name": "Morrisons British Baking Potatoes  4 Pack"
       },
       "Cheese": {
-        "price": 1.59,
-        "name": "Dairylea Lunchers Chicken & Cheese"
+        "price": 2.75,
+        "name": "Cathedral City British Mature Cheddar Cheese 350g"
       },
       "Apples": {
         "price": 0.45,
