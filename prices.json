@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "11/30/2026, 8:53:25 PM",
+  "lastUpdated": "12/3/2026, 9:54:27 AM",
   "prices": {
     "Tesco": {},
     "Asda": {},
@@ -30,7 +30,7 @@
         "name": "Morrisons Penne"
       },
       "Chicken Breast": {
-        "price": 2.75,
+        "price": 2.51,
         "name": "Morrisons British Chicken Breast Fillets 330g"
       },
       "Potatoes": {
@@ -38,8 +38,8 @@
         "name": "Morrisons British Baking Potatoes  4 Pack"
       },
       "Cheese": {
-        "price": 2.75,
-        "name": "Cathedral City British Mature Cheddar Cheese 350g"
+        "price": 2.95,
+        "name": "Port Salut Mild Soft French Creamy Cheese 185g"
       },
       "Apples": {
         "price": 0.45,
