@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "12/3/2026, 9:54:27 AM",
+  "lastUpdated": "12/4/2026, 4:52:28 PM",
   "prices": {
     "Tesco": {},
     "Asda": {},
     "Aldi": {},
     "Morrisons": {
       "Milk": {
-        "price": 1.75,
-        "name": "Morrisons British Semi Skimmed Milk 4 Pint"
+        "price": 1.25,
+        "name": "Belvita Milk & Cereal Biscuit Snack Bars Multipack"
       },
       "Bread": {
         "price": 0.74,
