@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "12/4/2026, 4:52:28 PM",
+  "lastUpdated": "12/6/2026, 5:01:21 PM",
   "prices": {
     "Tesco": {},
     "Asda": {},
@@ -23,7 +23,7 @@
       },
       "Rice": {
         "price": 0.85,
-        "name": "Morrisons Golden Vegetable Rice"
+        "name": "Morrisons Mexican Style Microwave Rice 250g"
       },
       "Pasta": {
         "price": 0.69,
@@ -38,8 +38,8 @@
         "name": "Morrisons British Baking Potatoes  4 Pack"
       },
       "Cheese": {
-        "price": 2.95,
-        "name": "Port Salut Mild Soft French Creamy Cheese 185g"
+        "price": 2.75,
+        "name": "Cathedral City British Mature Cheddar Cheese 350g"
       },
       "Apples": {
         "price": 0.45,
