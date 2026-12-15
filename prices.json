@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "12/13/2026, 11:30:04 PM",
+  "lastUpdated": "12/15/2026, 4:24:35 AM",
   "prices": {
     "Tesco": {},
     "Asda": {},
     "Aldi": {},
     "Morrisons": {
       "Milk": {
-        "price": 1.25,
-        "name": "Belvita Milk & Cereal Biscuit Snack Bars Multipack"
+        "price": 1.95,
+        "name": "Graham's Dairy Gold Jersey Milk 1L"
       },
       "Bread": {
         "price": 0.74,
@@ -22,8 +22,8 @@
         "name": "Fyffes Bananas 5 Pack"
       },
       "Rice": {
-        "price": 0.85,
-        "name": "Morrisons Golden Vegetable Rice"
+        "price": 1,
+        "name": "Bens Original Long Grain Microwave Rice"
       },
       "Pasta": {
         "price": 0.69,
@@ -38,8 +38,8 @@
         "name": "Morrisons British Baking Potatoes  4 Pack"
       },
       "Cheese": {
-        "price": 2.45,
-        "name": "Morrisons British Savers Mature White Cheddar  400g"
+        "price": 1.95,
+        "name": "Boursin Garlic & Herbs Soft French Cream Cheese Portions 6 x 16g"
       },
       "Apples": {
         "price": 0.45,
