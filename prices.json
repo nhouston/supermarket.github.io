@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "12/16/2026, 3:31:22 AM",
+  "lastUpdated": "12/16/2026, 6:45:37 PM",
   "prices": {
     "Tesco": {},
     "Asda": {},
     "Aldi": {},
     "Morrisons": {
       "Milk": {
-        "price": 1.95,
-        "name": "Graham's Dairy Gold Jersey Milk 1L"
+        "price": 1.75,
+        "name": "Morrisons British Semi Skimmed Milk 4 Pint"
       },
       "Bread": {
         "price": 0.74,
@@ -38,8 +38,8 @@
         "name": "Morrisons British Baking Potatoes  4 Pack"
       },
       "Cheese": {
-        "price": 1.5,
-        "name": "Ginsters Smoked Ham And Cheddar Pastry Toastie 130g"
+        "price": 1.95,
+        "name": "The Laughing Cow 8 Original Soft Cheese Spread Triangles 120g"
       },
       "Apples": {
         "price": 0.45,
