@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "12/16/2026, 6:45:37 PM",
+  "lastUpdated": "12/18/2026, 2:43:24 PM",
   "prices": {
     "Tesco": {},
     "Asda": {},
@@ -26,16 +26,16 @@
         "name": "Bens Original Long Grain Microwave Rice"
       },
       "Pasta": {
-        "price": 0.69,
-        "name": "Morrisons Penne"
+        "price": 0.41,
+        "name": "Morrisons Savers Pasta Shapes"
       },
       "Chicken Breast": {
         "price": 2.51,
         "name": "Morrisons British Chicken Breast Fillets 330g"
       },
       "Potatoes": {
-        "price": 0.79,
-        "name": "Morrisons British Baking Potatoes  4 Pack"
+        "price": 1,
+        "name": "Morrisons The Best Roasting Potatoes 1.5kg"
       },
       "Cheese": {
         "price": 1.95,
