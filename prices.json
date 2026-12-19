@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "12/18/2026, 2:43:24 PM",
+  "lastUpdated": "12/19/2026, 1:54:42 PM",
   "prices": {
     "Tesco": {},
     "Asda": {},
@@ -10,7 +10,7 @@
         "name": "Morrisons British Semi Skimmed Milk 4 Pint"
       },
       "Bread": {
-        "price": 0.74,
+        "price": 0.79,
         "name": "Morrisons White Medium Sliced Bread 800g"
       },
       "Eggs": {
@@ -26,8 +26,8 @@
         "name": "Bens Original Long Grain Microwave Rice"
       },
       "Pasta": {
-        "price": 0.41,
-        "name": "Morrisons Savers Pasta Shapes"
+        "price": 0.69,
+        "name": "Morrisons Penne"
       },
       "Chicken Breast": {
         "price": 2.51,
