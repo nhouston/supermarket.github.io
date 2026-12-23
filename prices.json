@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "12/22/2026, 3:39:37 PM",
+  "lastUpdated": "12/23/2026, 3:33:41 PM",
   "prices": {
     "Tesco": {},
     "Asda": {},
     "Aldi": {},
     "Morrisons": {
       "Milk": {
-        "price": 1.75,
-        "name": "Morrisons British Semi Skimmed Milk 4 Pint"
+        "price": 1.6,
+        "name": "Graham's Dairy Gold Jersey Milk 1L"
       },
       "Bread": {
-        "price": 0.79,
-        "name": "Morrisons White Medium Sliced Bread 800g"
+        "price": 1.35,
+        "name": "Morrisons Part Baked Petit Pains"
       },
       "Eggs": {
         "price": 1.85,
